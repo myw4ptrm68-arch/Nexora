@@ -22,13 +22,12 @@ Group Order Split helps 2 to 6 people share one online order and split the deliv
 
 
 ## Team
+- Sondos: Product Owner
 
-- Sondos: Product Owner sondos
+- Dana: Software Developer
 
-- Name 2: Software Developer dana
+- Jowan: QA Tester
 
-- Name 3: QA Tester jowan
+- Ghadah: QA Engineer
 
-- Name 4: QA Engineer Ghadah 
-
-- Name 5: QA Tester Sara 
+- Sara: QA Tester
